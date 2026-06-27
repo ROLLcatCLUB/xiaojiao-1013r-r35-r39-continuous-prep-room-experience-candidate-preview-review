@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "R37ReadonlyBridgeViewModel",
+  "type": "object",
+  "required": [
+    "data_source",
+    "write_allowed",
+    "formal_apply_allowed",
+    "viewmodels"
+  ],
+  "properties": {
+    "data_source": {
+      "enum": [
+        "fixture",
+        "readonly_endpoint_placeholder"
+      ]
+    },
+    "write_allowed": {
+      "const": false
+    },
+    "formal_apply_allowed": {
+      "const": false
+    },
+    "viewmodels": {
+      "type": "object"
+    }
+  }
+}

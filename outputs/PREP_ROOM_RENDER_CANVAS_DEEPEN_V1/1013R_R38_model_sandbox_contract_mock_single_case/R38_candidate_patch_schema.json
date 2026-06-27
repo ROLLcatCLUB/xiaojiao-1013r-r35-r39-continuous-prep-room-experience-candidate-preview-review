@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "required": [
+    "before_text",
+    "after_text",
+    "xiaojiao_suggestion",
+    "teacher_confirmation_required"
+  ],
+  "properties": {
+    "before_text": {
+      "type": "string"
+    },
+    "after_text": {
+      "type": "string"
+    },
+    "xiaojiao_suggestion": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "number"
+    },
+    "risk_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "teacher_confirmation_required": {
+      "const": true
+    },
+    "formal_apply_allowed": {
+      "const": false
+    }
+  }
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "input": "课件入口找不到",
+    "intent": "find_courseware_entry",
+    "frame_level": 3,
+    "room_id": "prep_room",
+    "tool_id": "courseware_workspace",
+    "slot_id": "courseware_entry",
+    "visible_result": "定位到右侧大屏草稿里的课件制作入口，不再跳到左下角流程关系。",
+    "blocked": false,
+    "action_gate_required": false
+  },
+  {
+    "input": "这段教案太乱",
+    "intent": "diagnose_lesson_body_structure",
+    "frame_level": 1,
+    "room_id": "prep_room",
+    "tool_id": "prep_notebook",
+    "slot_id": "xiaojiao_task_state",
+    "visible_result": "先定位到顶部小教状态/判断区，给出初步整理方向，再由老师决定具体跳到哪段。",
+    "blocked": false,
+    "action_gate_required": false
+  },
+  {
+    "input": "帮我生成大屏",
+    "intent": "preview_classroom_display",
+    "frame_level": 3,
+    "room_id": "prep_room",
+    "tool_id": "classroom_display_preview",
+    "slot_id": "classroom_display_screen",
+    "visible_result": "定位到右侧大屏预览/大屏草稿；只展示预览态，不导出、不生成正式课件。",
+    "blocked": false,
+    "action_gate_required": false
+  },
+  {
+    "input": "评价表怎么没有",
+    "intent": "assessment_rubric_missing",
+    "frame_level": 3,
+    "room_id": "prep_room",
+    "tool_id": "source_evidence",
+    "slot_id": "assessment_rubric",
+    "visible_result": "定位到右侧评价表预览，并显示 blocked：评价维度需教师确认。",
+    "blocked": true,
+    "action_gate_required": true
+  },
+  {
+    "input": "我要保存这个课包",
+    "intent": "save_package_requires_confirmation",
+    "frame_level": 3,
+    "room_id": "prep_room",
+    "tool_id": "teacher_action_gate",
+    "slot_id": "package_save_gate",
+    "visible_result": "定位到右侧保存/导出说明；当前只是预览说明，不能写入正式课包。",
+    "blocked": true,
+    "action_gate_required": true
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "data_source": "fixture",
+  "write_allowed": false,
+  "formal_apply_allowed": false,
+  "viewmodels": {
+    "lesson_viewmodel": {
+      "lesson_id": "2-1",
+      "title": "色彩的渐变",
+      "readonly": true
+    },
+    "courseware_preview_viewmodel": {
+      "status": "draft",
+      "source": "fixture"
+    },
+    "classroom_display_preview_viewmodel": {
+      "status": "draft",
+      "source": "fixture"
+    },
+    "materials_index_viewmodel": {
+      "status": "readonly_index"
+    },
+    "assessment_rubric_viewmodel": {
+      "status": "blocked_until_teacher_dimension"
+    },
+    "action_gate_state_viewmodel": {
+      "save": "blocked",
+      "export": "blocked",
+      "archive": "blocked"
+    }
+  },
+  "blocked_objects": [
+    "save_lesson",
+    "export_courseware",
+    "export_worksheet",
+    "write_feishu",
+    "write_memory",
+    "formal_apply"
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "ok": true,
+  "stage": "1013R_R38_MODEL_SANDBOX_CONTRACT_MOCK_SINGLE_CASE",
+  "generated_at": "2026-06-27T13:48:52+00:00",
+  "model_sandbox_contract": {
+    "provider": "mock_provider_only",
+    "provider_call_allowed": false,
+    "model_call_allowed": false,
+    "api_key_allowed": false,
+    "candidate_patch_allowed": "preview_only"
+  },
+  "prompt_input_schema": {
+    "type": "object",
+    "required": [
+      "teacher_input",
+      "lesson_context",
+      "provider_call_allowed"
+    ],
+    "properties": {
+      "teacher_input": {
+        "type": "string"
+      },
+      "lesson_context": {
+        "type": "object"
+      },
+      "provider_call_allowed": {
+        "const": false
+      }
+    }
+  },
+  "model_output_schema": {
+    "type": "object",
+    "required": [
+      "before_text",
+      "after_text",
+      "xiaojiao_suggestion",
+      "teacher_confirmation_required"
+    ],
+    "properties": {
+      "before_text": {
+        "type": "string"
+      },
+      "after_text": {
+        "type": "string"
+      },
+      "xiaojiao_suggestion": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      },
+      "risk_notes": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "teacher_confirmation_required": {
+        "const": true
+      },
+      "formal_apply_allowed": {
+        "const": false
+      }
+    }
+  },
+  "candidate_patch_schema": {
+    "type": "object",
+    "required": [
+      "before_text",
+      "after_text",
+      "xiaojiao_suggestion",
+      "teacher_confirmation_required"
+    ],
+    "properties": {
+      "before_text": {
+        "type": "string"
+      },
+      "after_text": {
+        "type": "string"
+      },
+      "xiaojiao_suggestion": {
+        "type": "string"
+      },
+      "confidence": {
+        "type": "number"
+      },
+      "risk_notes": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "teacher_confirmation_required": {
+        "const": true
+      },
+      "formal_apply_allowed": {
+        "const": false
+      }
+    }
+  },
+  "mock_candidate_fixture": {
+    "source": "mock_candidate_fixture",
+    "provider_call": false,
+    "model_call": false,
+    "teacher_input": "这段教案太乱，帮我整理教学过程。",
+    "before_text": "看图渐变，比较明度，尝试调色，展示作品。",
+    "after_text": "先观察自然与教材中的渐变，再比较同一颜色加入白色、黑色或灰色后的层次变化，随后用试色纸完成3到5格渐变，最后展示作品并说明颜色变化过程。",
+    "xiaojiao_suggestion": "把教学过程整理成观察、比较、试色、表达四步，方便老师逐段确认。",
+    "confidence": 0.72,
+    "risk_notes": [
+      "仅为 mock 候选",
+      "不能覆盖原教案",
+      "需要教师确认后才可进入 R40"
+    ],
+    "teacher_confirmation_required": true,
+    "formal_apply_allowed": false
+  },
+  "failure_strategy": [
+    "schema invalid -> blocked preview",
+    "provider required -> BLOCKED and request user authorization",
+    "teacher confirmation missing -> do not apply"
+  ],
+  "boundary": {
+    "stage": "1013R_R38_MODEL_SANDBOX_CONTRACT_MOCK_SINGLE_CASE",
+    "review_package_only": true,
+    "static_fixture_only": true,
+    "preview_only": true,
+    "readonly_contract_only": true,
+    "candidate_preview_only": true,
+    "runtime_connected": false,
+    "endpoint_registered": false,
+    "provider_called": false,
+    "model_called": false,
+    "database_written": false,
+    "feishu_written": false,
+    "memory_written": false,
+    "vector_index_written": false,
+    "student_data_read": false,
+    "real_generation_performed": false,
+    "formal_apply_performed": false,
+    "save_performed": false,
+    "export_performed": false,
+    "archive_performed": false,
+    "main_repo_pushed": false,
+    "main_runtime_modified": false,
+    "R40_requires_user_review": true
+  },
+  "final_status": "PASS_R38_MODEL_SANDBOX_CONTRACT_MOCK_SINGLE_CASE",
+  "next_stage": "R39_CANDIDATE_PREVIEW_BACKFILL"
+}

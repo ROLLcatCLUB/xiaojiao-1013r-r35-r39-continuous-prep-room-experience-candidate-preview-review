@@ -1,0 +1,20 @@
+{
+  "mode": "review_html_textual_smoke",
+  "pass": true,
+  "checks": {
+    "current_space_prep_room_visible": true,
+    "tool_groups_visible": true,
+    "xiaojiao_judgement_visible": true,
+    "preview_area_visible": true,
+    "assessment_blocked_visible": true,
+    "save_export_gate_visible": true,
+    "preview_only_visible": true,
+    "formal_apply_false_visible": true,
+    "red_review_markers_visible": true,
+    "review_mode_marker": true
+  },
+  "marker_counts": {
+    "hide_after_review": 30,
+    "product_retained": 0
+  }
+}

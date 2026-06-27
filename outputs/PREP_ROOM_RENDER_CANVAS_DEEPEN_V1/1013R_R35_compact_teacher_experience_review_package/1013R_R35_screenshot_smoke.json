@@ -1,0 +1,22 @@
+{
+  "available": false,
+  "mode": "html_textual_smoke_fallback",
+  "required_viewports": [
+    "default_prep_room",
+    "courseware_tool_clicked",
+    "assessment_input_blocked"
+  ],
+  "browser_candidates": [],
+  "playwright_available": false,
+  "fallback_reason": "local Playwright package and browser CLI are unavailable",
+  "screenshot_files": [],
+  "requested_files": [
+    "product_default_prep_room_2k.png",
+    "product_assessment_blocked_2k.png",
+    "product_save_gate_2k.png",
+    "review_mode_red_layers_2k.png"
+  ],
+  "truthful_status": "fallback",
+  "html_textual_smoke": true,
+  "scenario_state_textual_smoke": true
+}

@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "required": [
+    "teacher_input",
+    "lesson_context",
+    "provider_call_allowed"
+  ],
+  "properties": {
+    "teacher_input": {
+      "type": "string"
+    },
+    "lesson_context": {
+      "type": "object"
+    },
+    "provider_call_allowed": {
+      "const": false
+    }
+  }
+}

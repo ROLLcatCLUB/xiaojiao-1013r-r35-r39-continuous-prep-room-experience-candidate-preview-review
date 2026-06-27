@@ -1,0 +1,249 @@
+{
+  "package_id": "1013R_R35_R39_CONTINUOUS_PREP_ROOM_EXPERIENCE_TO_CANDIDATE_PREVIEW_REVIEW",
+  "generated_at": "2026-06-27T13:51:28+00:00",
+  "source_repo": "D:\\Documents\\SmartEdu\\xiaobei-core",
+  "target_dir": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013R_R35_R39_CONTINUOUS_PREP_ROOM_EXPERIENCE_TO_CANDIDATE_PREVIEW_REVIEW",
+  "copied_count": 37,
+  "missing": [],
+  "forbidden_hits": [],
+  "copy_items": [
+    {
+      "path": "backend/xiaobei_ai/prep_room_page_copy_package_binding_1013R_R21.py",
+      "copied": true,
+      "bytes": 111154,
+      "sha256": "5ff1caa9d7c9bcfb205afd6008ab9d60b5da7f0c31702ab9bfb0817c9bea504c"
+    },
+    {
+      "path": "backend/xiaobei_ai/prep_room_teacher_visible_smoke_1013R_R34.py",
+      "copied": true,
+      "bytes": 9182,
+      "sha256": "fb24bd385be1635cccece67d2be60598a65e122e5a18c22825846f63d476a657"
+    },
+    {
+      "path": "backend/xiaobei_ai/prep_room_continuous_experience_candidate_preview_1013R_R35_R39.py",
+      "copied": true,
+      "bytes": 23213,
+      "sha256": "8664ab3c927e85ea6fa6f199aaf6591892771f2df4eb084528047ead32c8b592"
+    },
+    {
+      "path": "scripts/build_1013R_R35_R39_continuous_prep_room_experience_candidate_preview.py",
+      "copied": true,
+      "bytes": 8127,
+      "sha256": "27891c20e44a6c12da8cc6630ed8c2ccc242e097178532f9626992f2b48bf565"
+    },
+    {
+      "path": "scripts/validate_1013R_R35_compact_teacher_experience_review_package.py",
+      "copied": true,
+      "bytes": 3616,
+      "sha256": "451c4bfd0dd5bfcfd7e9fd2b231135e3b4fe3dd0abd8ca933d90b3d40f83f478"
+    },
+    {
+      "path": "scripts/validate_1013R_R36_runtime_gate_audit_only.py",
+      "copied": true,
+      "bytes": 2007,
+      "sha256": "4abd45da19d9aea66f2f58b6b48170864bfbecb54255d80c55595acec3bc2477"
+    },
+    {
+      "path": "scripts/validate_1013R_R37_readonly_endpoint_bridge_contract.py",
+      "copied": true,
+      "bytes": 2109,
+      "sha256": "366dc95cb95d0f6fe8db36675dc80e76b29c5a1d9e73f153f962e8e28874b53d"
+    },
+    {
+      "path": "scripts/validate_1013R_R38_model_sandbox_contract_mock_single_case.py",
+      "copied": true,
+      "bytes": 2389,
+      "sha256": "50dd191afcef440a839ad2d1d66a57db7b16b2ff270642939f98118942b2cf4a"
+    },
+    {
+      "path": "scripts/validate_1013R_R39_candidate_preview_backfill.py",
+      "copied": true,
+      "bytes": 2023,
+      "sha256": "4654c06a53045a5ab75435c9896045736fc83f2ec141772a5657f23a0178c995"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R34_teacher_visible_smoke/1013R_R34_fixture_route_matrix.json",
+      "copied": true,
+      "bytes": 2021,
+      "sha256": "0ca6314019effc254fc67e0e3f21dbdc787ff257b80cfdf8cad84c9c10f485aa"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/1013R_R35_result.json",
+      "copied": true,
+      "bytes": 7527,
+      "sha256": "200cf98ba162d47738aa6ee9041a5e919c5be2e284e79acfd56858a2627c90a2"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/1013R_R35_teacher_experience_scenarios.json",
+      "copied": true,
+      "bytes": 4243,
+      "sha256": "5a212c23a2bb7ec3c70868cc029b5822baf8f7a619075eed000538200a429ec3"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/1013R_R35_product_dom_smoke.json",
+      "copied": true,
+      "bytes": 604,
+      "sha256": "dd05d4d4c3163ba57b0c7448acfb0c71e314f95d28f32cf5b2bdf8b24d6fae50"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/1013R_R35_review_dom_smoke.json",
+      "copied": true,
+      "bytes": 553,
+      "sha256": "16b45a1bf48f538ccb5956b8398b6781ccf6980aef8d6853e29988cd74cf01e3"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/1013R_R35_screenshot_smoke.json",
+      "copied": true,
+      "bytes": 654,
+      "sha256": "f08f6630ded6a3ce39d5f2a3d89bd04f2bf6a7131de7c5673a611abf18fdd1a2"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/1013R_R35_report.md",
+      "copied": true,
+      "bytes": 469,
+      "sha256": "e16195f551bde37dde587ee678ef1628b32af3160444b91a7873fdc858fa83c2"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/prep_room_R35_review_mode.html",
+      "copied": true,
+      "bytes": 1121355,
+      "sha256": "76acc677b401237266c47e709b4180f9811a07c15be9c1458bcab4424bff7704"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/prep_room_R35_product_mode.html",
+      "copied": true,
+      "bytes": 1122814,
+      "sha256": "b5e11b04967504d9a2b9f6dfbdcd10f6421490015ad91e88f624685c0d4e5f69"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/teacher_walkthrough_R35.md",
+      "copied": true,
+      "bytes": 3744,
+      "sha256": "0a6b119806b1def839547d6787068f0edf4024d11a25e1d3066aa06691e481d1"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/GPT_REVIEW_NOTE.md",
+      "copied": true,
+      "bytes": 711,
+      "sha256": "aaedd75aa74e191203f08ce3728b7fabd6801b04386e95027a900b8163d65b53"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R36_runtime_gate_audit_only/1013R_R36_runtime_gate_audit_matrix.json",
+      "copied": true,
+      "bytes": 3030,
+      "sha256": "51b71f063ce551647a7691016bd29d7459a35579c56027cff63e930418d48a59"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R36_runtime_gate_audit_only/1013R_R36_result.json",
+      "copied": true,
+      "bytes": 4845,
+      "sha256": "32bd86e4a03040572b35462df3aba65c72b3404e405110b177897ad2751ebd6f"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R36_runtime_gate_audit_only/1013R_R36_report.md",
+      "copied": true,
+      "bytes": 1729,
+      "sha256": "d5b2d96d3ad03fd4f11331ec2567efd5b0a6f9b334eef392bad0b56e8f95512b"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R37_readonly_endpoint_bridge_contract/R37_readonly_bridge_contract.md",
+      "copied": true,
+      "bytes": 795,
+      "sha256": "1812cd2e2bdc3d97576ad818eea2986a88af4d2c5b57c0059e8656960d819976"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R37_readonly_endpoint_bridge_contract/R37_readonly_bridge_schema.json",
+      "copied": true,
+      "bytes": 551,
+      "sha256": "4dc2507cb4464ec86e6b3293555d910ae04d38decba97c1182e1296706fd88be"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R37_readonly_endpoint_bridge_contract/R37_fixture_viewmodel.json",
+      "copied": true,
+      "bytes": 913,
+      "sha256": "f5f5e85023f22cfba00fe95ed914750447b9ee3325381ae15e3fb579aa56c801"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R37_readonly_endpoint_bridge_contract/R37_result.json",
+      "copied": true,
+      "bytes": 3019,
+      "sha256": "f5aede07440decf5973acaeafedeb6040ec3c6a39dafa9cb6621108c265962ed"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R38_model_sandbox_contract_mock_single_case/R38_model_sandbox_contract.md",
+      "copied": true,
+      "bytes": 817,
+      "sha256": "81c8b91369bece1d87a2ba7e7eecef084a70aa41bcbd433c84958cf6f704bbd9"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R38_model_sandbox_contract_mock_single_case/R38_prompt_input_schema.json",
+      "copied": true,
+      "bytes": 322,
+      "sha256": "330fe272e07d75de8b1791d68f9af3a55768971a4122b7a534d8c6c91917784b"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R38_model_sandbox_contract_mock_single_case/R38_model_output_schema.json",
+      "copied": true,
+      "bytes": 635,
+      "sha256": "a33668b051f483eb6eec78fc585c67409c3260563fd204839c13f9568d3f0ba6"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R38_model_sandbox_contract_mock_single_case/R38_candidate_patch_schema.json",
+      "copied": true,
+      "bytes": 635,
+      "sha256": "a33668b051f483eb6eec78fc585c67409c3260563fd204839c13f9568d3f0ba6"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R38_model_sandbox_contract_mock_single_case/R38_mock_candidate_fixture.json",
+      "copied": true,
+      "bytes": 819,
+      "sha256": "3c9a5e3879ad205e483fbe13af0c0f0983d1e5dd835a33004f1a514ffcafc00e"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R38_model_sandbox_contract_mock_single_case/R38_result.json",
+      "copied": true,
+      "bytes": 4226,
+      "sha256": "7492654ec80905648499b57819bfd868ec11dc4bf16d5b9101fb5a75a23e5aa0"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R39_candidate_preview_backfill/R39_candidate_preview_backfill_contract.md",
+      "copied": true,
+      "bytes": 715,
+      "sha256": "7d33665ec798ee8af99dc7e7852abde22a15d74e9f956d40b1d64bd08869c09d"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R39_candidate_preview_backfill/R39_candidate_preview_state.json",
+      "copied": true,
+      "bytes": 1287,
+      "sha256": "938414faca36b69f015292f9d4b77e493a51ac8f1089e0c9275ba631d0e573f5"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R39_candidate_preview_backfill/R39_product_mode_candidate_preview.html",
+      "copied": true,
+      "bytes": 1123890,
+      "sha256": "29f59ae928f84ab02b38e132f1937ad88acefc7d780f383c929fd5b98d6c857e"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R39_candidate_preview_backfill/R39_result.json",
+      "copied": true,
+      "bytes": 2439,
+      "sha256": "52ffb52f5c3cb49dc70b9ccef6372ed889b30131fd2a38bccb79a73f1d0d1d8f"
+    }
+  ],
+  "boundary": {
+    "runtime_connected": false,
+    "endpoint_registered": false,
+    "provider_called": false,
+    "model_called": false,
+    "database_written": false,
+    "feishu_written": false,
+    "memory_written": false,
+    "student_data_read": false,
+    "formal_apply_performed": false,
+    "save_performed": false,
+    "export_performed": false,
+    "archive_performed": false
+  },
+  "zip_path": "D:\\Documents\\SmartEdu\\xiaobei-core\\outputs\\PREP_ROOM_RENDER_CANVAS_DEEPEN_V1\\1013R_R35_R39_CONTINUOUS_PREP_ROOM_EXPERIENCE_TO_CANDIDATE_PREVIEW_REVIEW.zip",
+  "zip_sha256": "58c821c9127b14ed76bb9a2d40f47ad06a3f4df005ba3f223edb73a7f399daf0"
+}

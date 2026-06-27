@@ -1,0 +1,98 @@
+[
+  {
+    "capability": "大单元读取",
+    "decision": "allow_readonly",
+    "reason": "只读 viewmodel 可用于左侧目录和单元定位。",
+    "teacher_confirmation_required": false
+  },
+  {
+    "capability": "单课 viewmodel 读取",
+    "decision": "allow_readonly",
+    "reason": "只读读取当前课时结构，不改写教案正文。",
+    "teacher_confirmation_required": false
+  },
+  {
+    "capability": "课件 viewmodel 读取",
+    "decision": "allow_readonly",
+    "reason": "可读取课件草稿结构用于预览入口。",
+    "teacher_confirmation_required": false
+  },
+  {
+    "capability": "大屏 viewmodel 读取",
+    "decision": "allow_readonly",
+    "reason": "可读取大屏草稿结构用于预览。",
+    "teacher_confirmation_required": false
+  },
+  {
+    "capability": "资料索引读取",
+    "decision": "allow_readonly",
+    "reason": "可读资料索引，但不能写入资料库。",
+    "teacher_confirmation_required": false
+  },
+  {
+    "capability": "评价维度读取",
+    "decision": "allow_readonly",
+    "reason": "可读已有维度；缺失时 blocked。",
+    "teacher_confirmation_required": false
+  },
+  {
+    "capability": "候选生成",
+    "decision": "allow_fixture_only",
+    "reason": "R38 仅 mock candidate，不调用真实模型。",
+    "teacher_confirmation_required": true
+  },
+  {
+    "capability": "候选预览",
+    "decision": "allow_fixture_only",
+    "reason": "R39 仅回填候选预览，不覆盖原文。",
+    "teacher_confirmation_required": true
+  },
+  {
+    "capability": "保存备课本",
+    "decision": "hold",
+    "reason": "进入 R40 formal apply 决策前不得执行。",
+    "teacher_confirmation_required": true
+  },
+  {
+    "capability": "导出课件",
+    "decision": "hold",
+    "reason": "需要教师确认和正式导出授权。",
+    "teacher_confirmation_required": true
+  },
+  {
+    "capability": "导出学习单",
+    "decision": "hold",
+    "reason": "需要教师确认和正式导出授权。",
+    "teacher_confirmation_required": true
+  },
+  {
+    "capability": "写数据库",
+    "decision": "forbidden",
+    "reason": "当前连续推进包禁止真实写入。",
+    "teacher_confirmation_required": true
+  },
+  {
+    "capability": "写飞书",
+    "decision": "forbidden",
+    "reason": "当前连续推进包禁止真实外部写入。",
+    "teacher_confirmation_required": true
+  },
+  {
+    "capability": "写记忆",
+    "decision": "forbidden",
+    "reason": "当前连续推进包禁止记忆写入。",
+    "teacher_confirmation_required": true
+  },
+  {
+    "capability": "formal apply",
+    "decision": "forbidden",
+    "reason": "R40 前必须停止给用户审核。",
+    "teacher_confirmation_required": true
+  },
+  {
+    "capability": "学生数据读取",
+    "decision": "forbidden",
+    "reason": "当前包不接真实学生数据。",
+    "teacher_confirmation_required": true
+  }
+]

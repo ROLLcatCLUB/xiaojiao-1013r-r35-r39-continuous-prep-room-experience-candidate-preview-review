@@ -1,9 +1,42 @@
 {
   "package_id": "1013R_R35_R39_CONTINUOUS_PREP_ROOM_EXPERIENCE_TO_CANDIDATE_PREVIEW_REVIEW",
-  "generated_at": "2026-06-27T13:51:28+00:00",
+  "repo": "ROLLcatCLUB/xiaojiao-1013r-r35-r39-continuous-prep-room-experience-candidate-preview-review",
+  "branch": "master",
+  "observed_uploaded_commit": "4104f317f9ef28dcf7f2455c3e9e960f6aec16da",
+  "raw_link_checks": [
+    {
+      "path": "README.md",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/ROLLcatCLUB/xiaojiao-1013r-r35-r39-continuous-prep-room-experience-candidate-preview-review/master/README.md"
+    },
+    {
+      "path": "GPT_REVIEW_NOTE.md",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/ROLLcatCLUB/xiaojiao-1013r-r35-r39-continuous-prep-room-experience-candidate-preview-review/master/GPT_REVIEW_NOTE.md"
+    },
+    {
+      "path": "REVIEW_PACKAGE_MANIFEST.json",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/ROLLcatCLUB/xiaojiao-1013r-r35-r39-continuous-prep-room-experience-candidate-preview-review/master/REVIEW_PACKAGE_MANIFEST.json"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/1013R_R35_teacher_experience_scenarios.json",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/ROLLcatCLUB/xiaojiao-1013r-r35-r39-continuous-prep-room-experience-candidate-preview-review/master/outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/1013R_R35_teacher_experience_scenarios.json"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/prep_room_R35_product_mode.html",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/ROLLcatCLUB/xiaojiao-1013r-r35-r39-continuous-prep-room-experience-candidate-preview-review/master/outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R35_compact_teacher_experience_review_package/prep_room_R35_product_mode.html"
+    },
+    {
+      "path": "outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R39_candidate_preview_backfill/R39_product_mode_candidate_preview.html",
+      "status": 200,
+      "url": "https://raw.githubusercontent.com/ROLLcatCLUB/xiaojiao-1013r-r35-r39-continuous-prep-room-experience-candidate-preview-review/master/outputs/PREP_ROOM_RENDER_CANVAS_DEEPEN_V1/1013R_R39_candidate_preview_backfill/R39_product_mode_candidate_preview.html"
+    }
+  ],
   "forbidden_hits": [],
   "forbidden_scan_pass": true,
   "line_endings_guard": ".gitattributes with * -text",
-  "copy_count": 37,
   "zip_sha256": "58c821c9127b14ed76bb9a2d40f47ad06a3f4df005ba3f223edb73a7f399daf0"
 }
